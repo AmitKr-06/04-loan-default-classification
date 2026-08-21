@@ -31,7 +31,7 @@ A machine learning API that predicts loan default probability using LightGBM. Bu
 
 ## Quick Start
 
-### Using Docker (Recommended)
+### Using Docker
 
 ```bash
 # Pull the image
